@@ -1,0 +1,448 @@
+ 
+*{
+    margin: 50px;
+    padding: 0;
+    box-sizing: border-box;
+   
+ }
+ .body{
+    
+    width: 16rem;
+    height: 13rem;
+    background-color: blue;
+    border-radius: 50%;
+    position: absolute;
+ }
+ .body::before{
+    content: '';
+    width: 13rem;
+    height: 11rem;
+    background-color: white;
+    border-radius: 50%;
+    display: block;
+    position: absolute;
+    left:1.7rem;
+    top: 2rem;
+    
+
+ }
+ .body::after{
+    content: '';
+    width: 3rem;
+    height: 4rem;
+    background-color: white;
+    border-radius: 50%;
+    position: absolute;
+    left: 5rem;
+    border: 2px solid;
+    top:0.5rem;
+ }
+ .mouth{
+    width: 3rem;
+    height: 4rem;
+    background-color:white;
+    border-radius: 50%;
+    position: absolute;
+    left: 14.4rem;
+    border:2px solid;
+    top:6.8rem;
+ }
+  .mouth::before{
+    content: '';
+    width: 1.5rem;
+    height: 2rem;
+    background-color:black;
+    border-radius: 50%;
+    display: block;
+    position: absolute;
+    left:0.2rem;
+    top: 1.2rem;
+    
+
+ }
+  .mouth::after{
+    content: '';
+    width: 1.5rem;
+    height: 2rem;
+    background-color:black;
+    border-radius: 50%;
+    display: block;
+    position: absolute;
+    left:-1.8rem;
+    top: 1.2rem;
+    
+
+ }
+ .eye{
+    width: 0.8rem;
+    height: 0.8rem;
+    background-color: white;
+    border-radius: 50%;
+    position: absolute;
+    left:15rem;
+    top:9rem;
+ }
+  .eye::before{
+    content: '';
+    width: 0.8rem;
+    height: 0.8rem;
+    background-color:white;
+    border-radius: 50%;
+    display: block;
+    position: absolute;
+    left:-1.8rem;
+    top: -0.1rem;
+    
+
+ }
+ .eye::after{
+    content: '';
+    width: 2rem;
+    height: 2rem;
+    background-color:red;
+    border-radius: 50%;
+    display: block;
+    position: absolute;
+    left:-1.6rem;
+    top: 1.3rem;
+    border:2px solid;
+    
+
+ }
+ .hot{
+    width: 1.3rem;
+    height: 1rem;
+    background-color: white;
+    border-radius:50% ;
+    position: absolute;
+    left: 13.5rem;
+    top: 10.4rem;
+    border: 2px solid;
+
+ }
+  
+ .hot::before{
+    content: '';
+    width: 15rem;
+    height: 15rem;
+    background-color:blue;
+    /* border-radius: 50%; */
+    /* display: block; */
+    position: absolute;
+    left:-6rem;
+    top: 9rem;
+    
+
+ }
+ .hot::after{
+    content: '';
+    width: 12.5rem;
+    height: 12.5rem;
+    background-color:white;
+    border-radius: 50%;
+    /* display: block; */
+    position: absolute;
+    left:-4.8rem;
+    top: 9rem;
+    
+
+ }
+ .foot{
+    width: 5rem;
+    height: 4rem;
+    background-color: white;
+    border-radius: 50%;
+    position: absolute;
+    left: 6.8rem;
+    top: 33.5rem;
+    border: 1px solid;
+ }
+  .foot::before{
+    content: '';
+    width: 5rem;
+    height: 4rem;
+    background-color:white;
+    border-radius: 50%;
+    /* display: block; */
+    position: absolute;
+    left:11.9rem;
+    top: 0.1rem;
+    border: 1px solid;
+    
+
+ }
+  .foot::after{
+    content: '';
+    width: 7rem;
+    height: 5rem;
+    background-color:white;
+    border-radius: 50%;
+    /* display: block; */
+    position: absolute;
+    left:4.9rem;
+    top: -1.2rem;
+    
+
+ }
+ .hand{
+   height: 1.4rem;
+   width: 5rem;
+   background-color: blue;
+   position: relative;
+   transform: rotate(150deg);
+   top: 15rem;
+   left: 15.7rem;
+   border: 1px solid;
+   
+ }
+ .hand::before{
+   height: 1.4rem;
+   width: 5rem;
+   background-color: blue;
+   position: absolute;
+   transform: rotate(175deg);
+   top: 6.9rem;
+   left: 17.3rem;
+   border: 1px solid;
+   content: ''; 
+
+ }
+  .hand::after{
+      content: '';
+      height: 1rem;
+      width: 15rem;
+      background-color: brown;
+      position: absolute;
+      top: 4rem; 
+      left: 3.6rem;
+      transform: rotate(-150deg);
+       
+
+ } 
+ .hand1{
+   height: 4rem;
+   width: 4rem;
+   border-radius: 50%;
+   position: relative;
+   background-color: white;
+   top: 14rem;
+   left: -5rem;
+   border: 1px solid;
+ }
+ .hand1::before{
+   content: '';
+   height: 4rem;
+   width: 4rem;
+   border-radius: 50%;
+   background-color: white;
+   position:absolute;
+   top: -6rem;
+   left: 24rem;
+   border: 1px solid;
+
+ }
+ .hand1::after{
+   content: '';
+   height: 6rem;
+   width: 6rem;
+   border-radius: 50%;
+   position: absolute;
+   background-color: yellow;
+   left: 10.7rem;
+   top: -2rem;
+   border: 1px solid;
+ }
+ .hand2{
+   content: '';
+   height: 5rem;
+   width: 5rem;
+   border-radius: 50%;
+   position: absolute;
+   background-color: yellow;
+   left: 12.5rem;
+   top: 20.8rem;
+   border: 1px solid;
+ }
+ .hand2::before{
+          content:'';
+          height: 4rem;
+          width: 4rem;
+          border-radius: 50%;
+          position: absolute;
+          background-color: yellow;
+          left: 0.4rem;
+          top: 0.9rem;
+          border: 1px solid;
+
+ }
+ .hand2::after{
+   content: '';
+   width: 1.2rem;
+   height: 1.2rem;
+   border-radius: 50%;
+   background-color:brown;
+   position: absolute;
+   top: 3rem;
+   left: 2rem;
+ }
+ .hand3{
+   width: 0.1rem;
+   height: 1rem;
+   background-color: black;
+   position: relative;
+   top: 10rem;
+   left: 8.9rem;
+ }
+ .hand3::before{
+   content: '';
+   width: 6rem;
+   height: 4rem;
+   border-radius: 0 0 40px 40px;
+   position: absolute;
+   background-color: white;
+   top: 2.5rem;
+   left: -2.8rem;
+   border: 1px solid;
+ }
+ .hand3::after{
+   content: '';
+   width: 5rem;
+   height: 5rem;
+   position: absolute;
+   border-radius: 50%;
+   background-color: brown;
+   top: -10.9rem;
+   left: -3rem;
+   border: 1px solid;
+ }
+ .hand4{
+    width: 0.5rem;
+   height: 2rem;
+   background-color: white;
+   position: relative;
+   top: -6.5rem;
+   left: 17rem;
+
+   border-radius: 50%;
+   z-index: 1;
+
+ }
+ .hand4::before{
+   content: '';
+   width: 3rem;
+   height: 2rem;
+   position: absolute;
+   border-radius: 50%;
+   background-color: white;
+   top: 0.4rem;
+   left: -8.9rem;
+   z-index: -1;
+ }
+ .hand4::after{
+   content: '';
+   width: 3rem;
+   height: 2rem;
+   position: absolute;
+   border-radius: 50%;
+   background-color: white;
+   top: 0.4rem;
+   left: -11.4rem;
+   z-index: -1;
+
+ }
+   .hand5{
+    width: 0.1rem;
+   height: 1.6rem;
+   background-color: black;
+   position: relative;
+   top: -11.5rem;
+   left: 8.3rem;
+    z-index: 2;
+
+ }
+ .hand6{
+   height: 4rem;
+   width: 2rem;
+   position: relative;
+   background-color: white;
+   border-radius: 50%;
+   top: -17rem;
+   left: 4rem;
+   transform: rotate(-70deg);
+   border: 1px solid;
+
+
+ }
+ .hand6::before{
+   content: '';
+   height: 4rem;
+   width: 2rem;
+   position: absolute;
+   background-color: white;
+   border-radius: 50%;
+   top: 6.1rem;
+   left: 2.5rem;
+   transform: rotate(-45deg);
+   border: 1px solid;
+ }
+.hand7{
+   height: 0.1rem;
+   width: 5rem;
+   position: relative;
+   background-color: black;
+   top: -22.5rem;
+   left: 1rem;
+}
+.hand7::before{
+   content: '';
+   height: 0.1rem;
+   width: 4rem;
+   position: absolute;
+   background-color:black;
+   
+   transform: rotate(-15deg);
+   top: 1.5rem;
+   left:1rem;
+}
+.hand7::after{
+   content: '';
+   height: 0.1rem;
+   width: 4rem;
+   position: absolute;
+   background-color:black;
+   
+   transform: rotate(15deg);
+   top: -1.5rem;
+   left:1rem;
+}
+.hand8{
+   height: 0.1rem;
+   width: 5rem;
+   position: relative;
+   background-color: black;
+   top: -26.3rem;
+   left: 11rem;
+   transform: rotate(-10deg);
+}
+.hand8::before{
+   content: '';
+   height: 0.1rem;
+   width: 4rem;
+   position: absolute;
+   background-color:black;
+   
+   transform: rotate(15deg);
+   top: 1rem;
+   left:0.1rem;
+}
+.hand8::after{
+   content: '';
+   height: 0.1rem;
+   width: 4rem;
+   position: absolute;
+   background-color:black;
+   
+   transform: rotate(-35deg);
+   top: -2rem;
+   left:-1rem;
+}
